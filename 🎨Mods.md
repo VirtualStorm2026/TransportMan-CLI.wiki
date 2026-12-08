@@ -1,0 +1,52 @@
+# SUPPORT THE PROJECT
+**If you are doing forks or mods, please support our project by giving us credit. Thanks!**
+
+# 🎨 Mods in the game
+Welcome to this guide where we'll teach you how mods work, how to install them and how to make mods for the game.
+**We are not responsible for any damage or harm that may occur when executing mods.**
+**PLEASE get your mods from a trusted source.**
+**Mod support is featured and available since `v0.1.9-alpha`.**
+
+# 📝 Getting Started
+You'll have to compile the game by yourself to enable mod support.
+**v0.1.9-alpha**
+The mod will skip the main menu, loading directly.
+**v0.2.0a and above:**
+If a mod is detected, the mod option will be shown in the main menu or load directly. This behaviour can be changed modifying `LOAD_MOD_DIRECTLY`.
+
+# ⬇️ Installing mods
+To install mods, you must get them from a trusted source. Once you get them, follow these steps:
+1. Go to your game folder.
+2. Make a new folder named `mods` (case-sensitive).
+3. Inside the mods folder, create a text file and rename it to `__init__.py`. Make sure there's no .txt at the end of the file.
+4. Move your mod (has to be named `mod.py`) inside the mods folder.
+5. Run the game, and you'll see an extra option to run the mod. **The game loads whatever is inside the mod, so be careful where you get your mods.**
+
+# 🛠️ Creating mods
+It's very easy to make mods by your own if you know what you're doing. We only provide the basic steps to prepare your mod project.
+
+1. Grab the source code of the game (explained in the building guide).
+2. Inside the folder of the cloned repository, open `config.py`, and set `ENABLE_MODS` to `True`. This will enable mod support. Save changes and close.
+3. Create a folder named `mods`, and create an empty file inside that same folder named `__init__.py`.
+4. Inside the `mods` folder, create another file named `mod.py`. This will be your mod file.
+
+## 🏗️ Basic structure
+
+Your mod must match the following structure:
+
+`Declare your dependencies here.`
+
+`def play(): # This is where your main program will run. Add your main code here.`
+
+The main script will search for the `play()` function and run it. Anything that's outside the `play()` function will not run. If it doesn't find `play()`, it will not run and the game will crash.
+
+# 🔧 Troubleshooting
+
+## My mod gives an error
+If your mod is giving you an error when loading, be sure that the code of your mod is inside the `play()`.
+
+## My mod is not being detected by the game
+If your mod isn't being detected, be sure that `ENABLE_MODS` is set to `True` in the configuration file, that the mod is inside the `mods` folder and you made the blank `__init__.py` file inside the `mods` folder.
+
+## I want my mod skip the main menu
+If you want your mod load directly, skipping the main menu, set `LOAD_MOD_DIRECTLY` to `True` in the configuration file.
