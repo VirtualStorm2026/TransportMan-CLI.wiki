@@ -9,10 +9,10 @@ Welcome to this guide where we'll teach you how mods work, how to install them a
 
 # 📝 Getting Started
 You'll have to compile the game by yourself to enable mod support.
-**v0.1.9-alpha**
-The mod will skip the main menu, loading directly.
 **v0.2.0a and above:**
 If a mod is detected, the mod option will be shown in the main menu or load directly. This behaviour can be changed modifying `LOAD_MOD_DIRECTLY`.
+**v0.1.9-alpha**
+The mod will skip the main menu, loading directly.
 
 # ⬇️ Installing mods
 To install mods, you must get them from a trusted source. Once you get them, follow these steps:

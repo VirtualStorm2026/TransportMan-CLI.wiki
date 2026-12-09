@@ -57,6 +57,19 @@ If you don't know how to use Git, follow these steps:
 
 # 🛠️ Compiling the code
 
+# Automatized script
+We now include automated scripts to build quickly the game for your platform. We recommend using this method, as it's easier and saves you time.
+## Using the script
+1. Go inside the folder of the cloned repository.
+2. Go to `scripts/Building/`.
+
+Inside `scripts/Building/`, you'll find some files.
+
+### 🪟 Windows
+Simply double-click `build.bat`. The program will automatically compile the game for you.
+### 🐧 Linux
+Linux by now doesn't have scripts. We'll soon add one.
+
 ## 🪟 Windows
 
 Follow these steps to compile:
